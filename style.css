@@ -1,0 +1,159 @@
+body {
+    margin: 0;
+    font-family: sans-serif;
+    background-color: #626261;
+}
+
+
+header {
+    padding: 30px;
+    background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url("https://jivavoda.com.ua/wp-content/uploads/2025/08/naypopulyarnishi-hirs%CA%B9ki-pidyomnyky-zakarpattya-1024x559.webp");
+    background-size: cover;
+}
+
+
+nav {
+    background-color: gray;
+    padding: 20px;
+    text-align: center;
+    border-radius: 28px;
+    margin-bottom: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 25px;
+    margin: 20px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    font-size: 30px;
+}
+
+
+h1, h2, h3, h4, h5 {
+    color: white;
+    text-align: center;
+}
+
+h1 { font-size: 52px; }
+h2 { font-size: 40px; }
+h3 { font-size: 40px; }
+h4 { font-size: 45px; background: black; padding: 20px; }
+h5 { font-size: 45px; }
+
+p {
+    color: white;
+    font-size: 28px;
+    text-align: center;
+    line-height: 1.5;
+}
+
+
+.contacts {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.an2, .an3 {
+    display: inline-block;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 20px;
+    background-color: gray;
+    color: white;
+    text-decoration: none;
+    font-size: 25px;
+    transition: 0.3s;
+}
+
+.an2:hover, .an3:hover {
+    background-color: white;
+    color: gray;
+}
+
+
+main {
+    padding: 30px;
+}
+
+.section1 {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.domik {
+    width: 30%;
+    border-radius: 15px;
+    transition: 0.5s;
+}
+
+.domik:hover {
+    transform: scale(1.1);
+}
+
+
+.an4 {
+    display: block;
+    width: fit-content;
+    margin: 30px auto;
+    padding: 15px 60px;
+    font-size: 30px;
+    background-color: gray;
+    color: white;
+    text-decoration: none;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.an4:hover {
+    background-color: white;
+    color: black;
+}
+
+
+ul {
+    color: white;
+    font-size: 30px;
+    margin-left: 40px;
+}
+
+li:hover {
+    font-size: 35px;
+}
+
+
+footer {
+    padding: 30px;
+    background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url("https://house.24tv.ua/resources/photos/news/202012/1474559_14731929.jpg");
+    background-size: cover;
+}
+
+.maps {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+iframe {
+    width: 500px;
+    height: 300px;
+    border-radius: 15px;
+    border: none;
+}
+
+.footer2 {
+    background-color: #626261;
+    border-radius: 20px;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+
